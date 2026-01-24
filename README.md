@@ -1,53 +1,104 @@
-# Getting Started with Create React App
+# Mini Loja React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Uma aplicação de loja virtual construída com **React**, oferecendo uma experiência de compra simples e intuitiva.
 
-## Available Scripts
+## 🚀 Sobre o Projeto
 
-In the project directory, you can run:
+Mini Loja React é um projeto desenvolvido com React e Create React App, fornecendo funcionalidades básicas para uma plataforma de e-commerce. O projeto é ideal para aprender os conceitos fundamentais de React e desenvolvimento web moderno.
+
+## 📋 Pré-requisitos
+
+Antes de começar, certifique-se de ter instalado:
+
+- **Node.js** (versão 14 ou superior)
+- **npm** (geralmente incluído com Node.js)
+
+## 🔧 Instalação
+
+1. Clone ou acesse o diretório do projeto
+2. Instale as dependências:
+
+```bash
+npm install
+```
+
+## 📜 Scripts Disponíveis
+
+No diretório do projeto, você pode executar:
 
 ### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Executa a aplicação em modo de desenvolvimento.
+Abra [http://localhost:3000](http://localhost:3000) para visualizar no navegador.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+A página será recarregada quando você fizer alterações.
+Você também verá erros de lint no console.
 
 ### `npm test`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Inicia o executor de testes em modo de observação interativa.
+Veja a seção sobre [testes](https://facebook.github.io/create-react-app/docs/running-tests) para mais informações.
 
 ### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Compila a aplicação para produção na pasta `build`.
+A compilação é otimizada para o melhor desempenho.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Os arquivos são minificados e os nomes incluem hashes.
+Sua aplicação está pronta para ser implantada!
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Veja a seção sobre [implantação](https://facebook.github.io/create-react-app/docs/deployment) para mais informações.
 
-### `npm run eject`
+## 📁 Estrutura do Projeto
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```
+mini-loja-react/
+├── public/
+│   ├── index.html
+│   ├── manifest.json
+│   └── robots.txt
+├── src/
+│   ├── App.js
+│   ├── App.css
+│   ├── App.test.js
+│   ├── index.js
+│   ├── index.css
+│   ├── reportWebVitals.js
+│   └── setupTests.js
+├── package.json
+└── README.md
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🛠 Tecnologias Utilizadas
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- **React** ^19.2.3 - Biblioteca JavaScript para construção de interfaces de usuário
+- **React DOM** ^19.2.3 - Integração do React com o DOM
+- **React Scripts** 5.0.1 - Scripts e configurações do Create React App
+- **Testing Library** - Ferramentas para testes unitários e de integração
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 📝 Documentação Oficial
 
-## Learn More
+Para aprender mais sobre React e Create React App:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- [Documentação de Create React App](https://facebook.github.io/create-react-app/docs/getting-started)
+- [Documentação React](https://reactjs.org/)
+- [Testes em React](https://facebook.github.io/create-react-app/docs/running-tests)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 📦 Build para Produção
 
-### Code Splitting
+```bash
+npm run build
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Cria uma build otimizada para produção na pasta `build`.
+
+## 🤝 Contribuindo
+
+Sinta-se livre para fazer fork, criar branches e enviar pull requests com melhorias.
+
+## 📄 Licença
+
+Este projeto é de código aberto e está disponível sob a licença MIT.
 
 ### Analyzing the Bundle Size
 
